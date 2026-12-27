@@ -1,0 +1,18 @@
+﻿.mark{width:46px;height:46px;object-fit:contain}.logo span{max-width:220px;overflow:hidden;text-overflow:ellipsis}.logo{font-size:24px}
+.preferences{grid-template-columns:1fr 1fr}.controls,.themes{display:flex;flex-wrap:wrap;gap:10px;margin:15px 0 24px}.themes button{border:1px solid #cbbdb6;padding:12px}.themes i{width:18px;height:18px;border-radius:50%}.themes [aria-pressed=true]{outline:2px solid currentColor}.sampleLogo{display:grid;place-items:center;width:64px;height:64px;background:#442728;color:#edc286;font-size:36px;border-radius:14px;margin:14px 0}.preferences small{margin-top:8px}.preferences .danger{display:block}button:disabled{opacity:.6;cursor:default}.unlock{max-width:390px;margin:12vh auto;text-align:center;padding:32px}.unlock form{margin:28px 0 14px}.unlock input{text-align:center;letter-spacing:6px}aside:empty,header:empty{display:none}
+body[data-theme=Sage]{--ink:#304937;--paper:#f2f5ee;--tint:#f8e7d6;--tone:#446350}
+body[data-theme=Lavender]{--ink:#392945;--paper:#f6f2fa;--tint:#f1def3;--tone:#714e87}
+body[data-theme=Midnight]{--ink:#1b1621;--paper:#231f29;--tint:#edd2de;--tone:#76526b;--line:#524653;color:#fff1e5;color-scheme:dark}
+body:is([data-theme=Sage],[data-theme=Lavender],[data-theme=Midnight]){background:var(--paper);--green:var(--tone)}
+body:is([data-theme=Sage],[data-theme=Lavender],[data-theme=Midnight]) :is(aside,.sampleLogo){background:var(--ink)}
+body:is([data-theme=Sage],[data-theme=Lavender],[data-theme=Midnight]) .safe{background:linear-gradient(120deg,var(--ink),var(--tone))}
+body[data-theme=Sage] .hero{background-image:url(journal.png);background-color:#f8e7d6;background-position:right -95px center}
+body:is([data-theme=Sage],[data-theme=Lavender],[data-theme=Midnight]) .hero:before{background:linear-gradient(90deg,var(--tint) 25%,transparent 63%)}
+body[data-theme=Sage]{color:#304937}body[data-theme=Lavender]{color:#392945}
+body[data-theme=Midnight] :is(article:not(.safe),.stats,.box,dialog,.ring div,input,select,textarea){background:#332c3c;color:#fff1e5;border-color:#574859}
+body[data-theme=Midnight] :is(p,small,.tick span,.title button,.danger){color:#eacbc7}
+body[data-theme=Midnight] .hero,body[data-theme=Midnight] .hero p{color:#392332}
+body[data-theme=Midnight] button:hover{background:#60485a;color:white}
+@media(max-width:780px){.preferences{grid-template-columns:1fr}.logo span{max-width:185px}body[data-theme=Sage] .hero{background-position:right -114px center}}
+
+.erasePanel{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;border:1px solid #ce847a}.erasePanel p{margin:6px 0 0}.erase{background:#a5302c;color:white;padding:13px 18px}.erase:hover,body[data-theme=Midnight] .erase:hover{background:#821f1c;color:white}
